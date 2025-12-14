@@ -1,0 +1,23 @@
+
+2025-12-14T13:56:56.805169 | failed_login | {{1}} | Wrong username or password
+2025-12-14T13:57:02.426860 | failed_login | {{ 1 }} | Wrong username or password
+2025-12-14T13:57:07.824420 | failed_login | {{ ls }} | Wrong username or password
+2025-12-14T13:57:09.997577 | failed_login | test | Wrong username or password
+2025-12-14T13:57:12.746993 | failed_login | test | Wrong username or password
+2025-12-14T13:57:28.283606 | failed_login | username | Wrong username or password
+2025-12-14T14:04:25.417937 | failed_login | username | IP: 127.0.0.1
+აქიდან უკვე შევცვალე ყველა failed_login-ები invalid_input-ებად, ასევე დავამატე Bcrypt ჰეშირება პაროლისთვის, რომელიც ჯერ იჰაშება და შემდეგ შედის ბაზაში.
+2025-12-14T14:04:37.267931 | invalid_input | admin | IP: 127.0.0.1
+2025-12-14T14:24:18.786662 | invalid_input | dachy5555@gmail.com | IP: 127.0.0.1
+დაემატა account_blocked ლოგი შემდეგი ჩანაწერით ანუ Brute force შეტევითი დაცვის მიზნით - (ისევ ძველი კოდი ჩავწერე და იწერება Memory-ში შეტევების რაოდენობა)
+2025-12-14T14:44:21.305702 | account_blocked | ss | IP: 127.0.0.1
+2025-12-14T14:47:56.168196 | invalid_input | - | IP: 127.0.0.1
+2025-12-14T14:48:03.410002 | invalid_input | 'OR 1=1 --' | IP: 127.0.0.1
+2025-12-14T14:51:58.677019 | invalid_input | 'OR 1=1 --' | IP 127.0.0.1
+2025-12-14T14:52:03.323006 | invalid_input | - | IP 127.0.0.1
+2025-12-14T14:52:03.686300 | invalid_input | ss | IP 127.0.0.1
+2025-12-14T14:52:03.858030 | invalid_input | ss | IP 127.0.0.1
+2025-12-14T14:52:04.191713 | invalid_input | ss | IP 127.0.0.1
+2025-12-14T14:52:07.430213 | invalid_input | ss | IP 127.0.0.1
+2025-12-14T14:52:07.882072 | account_blocked | ss | IP 127.0.0.1 blocked for 300s
+2025-12-14T14:52:07.882268 | invalid_input | ss | IP 127.0.0.1
